@@ -35,3 +35,7 @@ The release build is signed with the local debug key, so it is meant for your ow
 This repository holds only the app's code. The stories belong to their publishers. Several outlets allow their feeds to be used for personal, non-commercial reading only, so check their terms before you share a built app or use it for anything else.
 
 Freesheet is not connected to or endorsed by any of the outlets it reads.
+
+## Licence
+
+The code is under the [MIT licence](LICENSE). It does not cover the news stories, pictures or names of the outlets.
