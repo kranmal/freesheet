@@ -1,6 +1,6 @@
 # Freesheet
 
-A free news app for Android that gathers headlines from many outlets in one place. There is no account, no server and no paywall: the phone reads each outlet's public feed directly, and your choices stay on the phone.
+A free news app for Android and iPhone that gathers headlines from many outlets in one place. There is no account, no server and no paywall: the phone reads each outlet's public feed directly, and your choices stay on the phone.
 
 Stories that need payment are left out, never unlocked. Most stories open on the publisher's own site.
 
@@ -16,6 +16,8 @@ Stories that need payment are left out, never unlocked. Most stories open on the
 
 ## Building it
 
+### Android
+
 You need Android 16 (API 36) or newer on the phone. To build, you need a JDK, Gradle and the Android SDK with platform 37.
 
 On Windows, `build.ps1` expects them in `%USERPROFILE%\android-tools`, in folders named `jdk`, `gradle` and `sdk`:
@@ -29,6 +31,21 @@ The finished apps are copied to `out`. Add `-Live` to make the tests read the re
 With your own Gradle, run `gradle testDebugUnitTest assembleRelease`. Android builds can fail on long Windows paths, so keep the folder path short.
 
 The release build is signed with the local debug key, so it is meant for your own phone, not for a store.
+
+### iPhone
+
+The iPhone app is in `ios`. It is written in Swift and SwiftUI, uses no outside packages, and needs iOS 26 or newer. To build it, you need a Mac with Xcode 26 or newer.
+
+Open `ios/Freesheet.xcodeproj`, choose an iPhone simulator and press Run. From a terminal, the tests run with:
+
+```sh
+cd ios
+xcodebuild test -project Freesheet.xcodeproj -scheme Freesheet -destination 'platform=iOS Simulator,name=iPhone 17'
+```
+
+Put `TEST_RUNNER_FREESHEET_LIVE=1` in front of `xcodebuild` to make the tests read the real feeds too.
+
+To run it on your own iPhone, choose your team under Signing & Capabilities for both the Freesheet and FreesheetWidget targets. If Xcode says the bundle identifier or the App Group is taken, change them to your own. The App Group is named in `ios/Config/Freesheet.entitlements` and `ios/Shared/TopStories.swift`.
 
 ## About the news
 
