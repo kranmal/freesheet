@@ -1,0 +1,346 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 77;
+	objects = {
+		F5EE00000000000000000028 /* Freesheet */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Freesheet;
+			sourceTree = "<group>";
+		};
+		F5EE00000000000000000029 /* Shared */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		F5EE0000000000000000002A /* Widget */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Widget;
+			sourceTree = "<group>";
+		};
+		F5EE0000000000000000002B /* Tests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		F5EE0000000000000000002C /* Config */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Config;
+			sourceTree = "<group>";
+		};
+		F5EE0000000000000000000B /* Freesheet.app */ = {
+			isa = PBXFileReference;
+			explicitFileType = wrapper.application;
+			includeInIndex = 0;
+			path = Freesheet.app;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		F5EE00000000000000000015 /* FreesheetWidget.appex */ = {
+			isa = PBXFileReference;
+			explicitFileType = "wrapper.app-extension";
+			includeInIndex = 0;
+			path = FreesheetWidget.appex;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		F5EE0000000000000000001F /* FreesheetTests.xctest */ = {
+			isa = PBXFileReference;
+			explicitFileType = wrapper.cfbundle;
+			includeInIndex = 0;
+			path = FreesheetTests.xctest;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		F5EE00000000000000000002 /* Main */ = {
+			isa = PBXGroup;
+			children = (F5EE00000000000000000028, F5EE00000000000000000029, F5EE0000000000000000002A, F5EE0000000000000000002B, F5EE0000000000000000002C, F5EE00000000000000000003,);
+			sourceTree = "<group>";
+		};
+		F5EE00000000000000000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (F5EE0000000000000000000B, F5EE00000000000000000015, F5EE0000000000000000001F,);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		F5EE00000000000000000032 /* FreesheetWidget.appex in Embed */ = {
+			isa = PBXBuildFile;
+			fileRef = F5EE00000000000000000015;
+			settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); };
+		};
+		F5EE00000000000000000033 /* Embed Widget */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (F5EE00000000000000000032,);
+			name = "Embed Widget";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F5EE0000000000000000000C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F5EE0000000000000000000D /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F5EE0000000000000000000E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F5EE00000000000000000016 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F5EE00000000000000000017 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F5EE00000000000000000018 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F5EE00000000000000000020 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F5EE00000000000000000021 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F5EE00000000000000000022 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F5EE0000000000000000003C /* proxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F5EE00000000000000000001;
+			proxyType = 1;
+			remoteGlobalIDString = F5EE00000000000000000014;
+			remoteInfo = FreesheetWidget;
+		};
+		F5EE0000000000000000003D /* dependency */ = {
+			isa = PBXTargetDependency;
+			target = F5EE00000000000000000014;
+			targetProxy = F5EE0000000000000000003C;
+		};
+		F5EE0000000000000000003E /* proxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F5EE00000000000000000001;
+			proxyType = 1;
+			remoteGlobalIDString = F5EE0000000000000000000A;
+			remoteInfo = Freesheet;
+		};
+		F5EE0000000000000000003F /* dependency */ = {
+			isa = PBXTargetDependency;
+			target = F5EE0000000000000000000A;
+			targetProxy = F5EE0000000000000000003E;
+		};
+		F5EE00000000000000000064 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = "NO";
+				CLANG_ENABLE_MODULES = "YES";
+				CODE_SIGN_STYLE = "Automatic";
+				CURRENT_PROJECT_VERSION = "12";
+				DEBUG_INFORMATION_FORMAT = "dwarf";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_TESTABILITY = "YES";
+				ENABLE_USER_SCRIPT_SANDBOXING = "YES";
+				GCC_OPTIMIZATION_LEVEL = "0";
+				GENERATE_INFOPLIST_FILE = "NO";
+				IPHONEOS_DEPLOYMENT_TARGET = "26.0";
+				MARKETING_VERSION = "0.12";
+				ONLY_ACTIVE_ARCH = "YES";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = "iphoneos";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = "5.0";
+				TARGETED_DEVICE_FAMILY = "1";
+			};
+			name = Debug;
+		};
+		F5EE00000000000000000065 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = "NO";
+				CLANG_ENABLE_MODULES = "YES";
+				CODE_SIGN_STYLE = "Automatic";
+				CURRENT_PROJECT_VERSION = "12";
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_USER_SCRIPT_SANDBOXING = "YES";
+				GENERATE_INFOPLIST_FILE = "NO";
+				IPHONEOS_DEPLOYMENT_TARGET = "26.0";
+				MARKETING_VERSION = "0.12";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = "iphoneos";
+				SWIFT_COMPILATION_MODE = "wholemodule";
+				SWIFT_VERSION = "5.0";
+				TARGETED_DEVICE_FAMILY = "1";
+				VALIDATE_PRODUCT = "YES";
+			};
+			name = Release;
+		};
+		F5EE00000000000000000066 /* configurations */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (F5EE00000000000000000064, F5EE00000000000000000065,);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F5EE0000000000000000006E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "AppIcon";
+				CODE_SIGN_ENTITLEMENTS = "Config/Freesheet.entitlements";
+				INFOPLIST_FILE = "Config/App.plist";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = "app.freesheet";
+			};
+			name = Debug;
+		};
+		F5EE0000000000000000006F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "AppIcon";
+				CODE_SIGN_ENTITLEMENTS = "Config/Freesheet.entitlements";
+				INFOPLIST_FILE = "Config/App.plist";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = "app.freesheet";
+			};
+			name = Release;
+		};
+		F5EE00000000000000000070 /* configurations */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (F5EE0000000000000000006E, F5EE0000000000000000006F,);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F5EE00000000000000000078 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = "YES";
+				CODE_SIGN_ENTITLEMENTS = "Config/Freesheet.entitlements";
+				INFOPLIST_FILE = "Config/Widget.plist";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = "app.freesheet.widget";
+				SKIP_INSTALL = "YES";
+			};
+			name = Debug;
+		};
+		F5EE00000000000000000079 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = "YES";
+				CODE_SIGN_ENTITLEMENTS = "Config/Freesheet.entitlements";
+				INFOPLIST_FILE = "Config/Widget.plist";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = "app.freesheet.widget";
+				SKIP_INSTALL = "YES";
+			};
+			name = Release;
+		};
+		F5EE0000000000000000007A /* configurations */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (F5EE00000000000000000078, F5EE00000000000000000079,);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F5EE00000000000000000082 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = "YES";
+				PRODUCT_BUNDLE_IDENTIFIER = "app.freesheet.tests";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Freesheet.app/Freesheet";
+			};
+			name = Debug;
+		};
+		F5EE00000000000000000083 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = "YES";
+				PRODUCT_BUNDLE_IDENTIFIER = "app.freesheet.tests";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Freesheet.app/Freesheet";
+			};
+			name = Release;
+		};
+		F5EE00000000000000000084 /* configurations */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (F5EE00000000000000000082, F5EE00000000000000000083,);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F5EE0000000000000000000A /* Freesheet */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F5EE00000000000000000070;
+			buildPhases = (F5EE0000000000000000000C, F5EE0000000000000000000D, F5EE0000000000000000000E, F5EE00000000000000000033,);
+			buildRules = ();
+			dependencies = (F5EE0000000000000000003D,);
+			fileSystemSynchronizedGroups = (F5EE00000000000000000028, F5EE00000000000000000029,);
+			name = Freesheet;
+			productName = Freesheet;
+			productReference = F5EE0000000000000000000B;
+			productType = "com.apple.product-type.application";
+		};
+		F5EE00000000000000000014 /* FreesheetWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F5EE0000000000000000007A;
+			buildPhases = (F5EE00000000000000000016, F5EE00000000000000000017, F5EE00000000000000000018,);
+			buildRules = ();
+			dependencies = ();
+			fileSystemSynchronizedGroups = (F5EE0000000000000000002A, F5EE00000000000000000029,);
+			name = FreesheetWidget;
+			productName = FreesheetWidget;
+			productReference = F5EE00000000000000000015;
+			productType = "com.apple.product-type.app-extension";
+		};
+		F5EE0000000000000000001E /* FreesheetTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F5EE00000000000000000084;
+			buildPhases = (F5EE00000000000000000020, F5EE00000000000000000021, F5EE00000000000000000022,);
+			buildRules = ();
+			dependencies = (F5EE0000000000000000003F,);
+			fileSystemSynchronizedGroups = (F5EE0000000000000000002B,);
+			name = FreesheetTests;
+			productName = FreesheetTests;
+			productReference = F5EE0000000000000000001F;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		F5EE00000000000000000001 /* Project */ = {
+			isa = PBXProject;
+			attributes = {BuildIndependentTargetsInParallel = 1; LastUpgradeCheck = 2700; TargetAttributes = {F5EE0000000000000000001E = {TestTargetID = F5EE0000000000000000000A;};};};
+			buildConfigurationList = F5EE00000000000000000066;
+			developmentRegion = "en-GB";
+			hasScannedForEncodings = 0;
+			knownRegions = ("en-GB", Base,);
+			mainGroup = F5EE00000000000000000002;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = F5EE00000000000000000003;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (F5EE0000000000000000000A, F5EE00000000000000000014, F5EE0000000000000000001E,);
+		};
+	};
+	rootObject = F5EE00000000000000000001;
+}
